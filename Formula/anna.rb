@@ -1,4 +1,5 @@
-# Anna, from its signed release archives (https://github.com/anna-editor/releases).
+# Anna, from its release archives (https://github.com/anna-editor/releases).
+# Homebrew checks each against its SHA-256 below, not the release's signature.
 # Written by tools/formula.sh from anna's contrib/homebrew/anna.rb.in for
 # each release: edits here go with the next one.
 class Anna < Formula
@@ -10,23 +11,23 @@ class Anna < Formula
   # on_arm or on_intel. The version comes from the archives' names.
   on_macos do
     on_arm do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.0/anna-1.0.0-macos-universal.tar.gz"
-      sha256 "6236be9ff435e113f574cf5381083d08f051d8d51911231d347919f9f184fbb1"
+      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-macos-universal.tar.gz"
+      sha256 "e9c0069c743b79fbc71c7a1bc73d2b894c279a14395c125ab99e9d3947ca5045"
     end
     on_intel do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.0/anna-1.0.0-macos-universal.tar.gz"
-      sha256 "6236be9ff435e113f574cf5381083d08f051d8d51911231d347919f9f184fbb1"
+      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-macos-universal.tar.gz"
+      sha256 "e9c0069c743b79fbc71c7a1bc73d2b894c279a14395c125ab99e9d3947ca5045"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.0/anna-1.0.0-linux-x86_64.tar.gz"
-      sha256 "e88eec91a5a818147db5068464d3896f70d45d6145bbae31a51c44236ec67f22"
+      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-linux-x86_64.tar.gz"
+      sha256 "fc1570048df0bd7218306ab04adb4b22080d647dd5bdaa16ee0687cd83337e04"
     end
     on_arm do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.0/anna-1.0.0-linux-aarch64.tar.gz"
-      sha256 "ffecb5f8da6e945f958346a765666c0f10cd4521172ba9f15c5a8817ac4b46ae"
+      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-linux-aarch64.tar.gz"
+      sha256 "11273331665829ea36cdf46e030878332ac0033a712d063ecdad07e12de8bd45"
     end
   end
 
