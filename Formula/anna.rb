@@ -11,23 +11,23 @@ class Anna < Formula
   # on_arm or on_intel. The version comes from the archives' names.
   on_macos do
     on_arm do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-macos-universal.tar.gz"
-      sha256 "e9c0069c743b79fbc71c7a1bc73d2b894c279a14395c125ab99e9d3947ca5045"
+      url "https://github.com/anna-editor/releases/releases/download/v1.1.0/anna-1.1.0-macos-universal.tar.gz"
+      sha256 "06f915af29b38eba9d9729c4f17cee9fa0d46dace23ac6999071cd41714d8d85"
     end
     on_intel do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-macos-universal.tar.gz"
-      sha256 "e9c0069c743b79fbc71c7a1bc73d2b894c279a14395c125ab99e9d3947ca5045"
+      url "https://github.com/anna-editor/releases/releases/download/v1.1.0/anna-1.1.0-macos-universal.tar.gz"
+      sha256 "06f915af29b38eba9d9729c4f17cee9fa0d46dace23ac6999071cd41714d8d85"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-linux-x86_64.tar.gz"
-      sha256 "fc1570048df0bd7218306ab04adb4b22080d647dd5bdaa16ee0687cd83337e04"
+      url "https://github.com/anna-editor/releases/releases/download/v1.1.0/anna-1.1.0-linux-x86_64.tar.gz"
+      sha256 "797ce45cf47f505e030c5f1a70e6aa496094c4ef52ef3c3ca91c505744ff61af"
     end
     on_arm do
-      url "https://github.com/anna-editor/releases/releases/download/v1.0.1/anna-1.0.1-linux-aarch64.tar.gz"
-      sha256 "11273331665829ea36cdf46e030878332ac0033a712d063ecdad07e12de8bd45"
+      url "https://github.com/anna-editor/releases/releases/download/v1.1.0/anna-1.1.0-linux-aarch64.tar.gz"
+      sha256 "c4dc18b25f9f010ba2368a8dfb70d888176a45c5fbbc8fe1b21994ed17dedce8"
     end
   end
 
